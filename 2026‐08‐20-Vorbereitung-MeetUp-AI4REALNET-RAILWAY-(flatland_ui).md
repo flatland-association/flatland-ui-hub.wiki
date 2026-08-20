@@ -1,10 +1,12 @@
-Ziele
-MVP von Flatland_UI um damit ein Experiment mit Dispatchern machen zu können im Bereich Co-Learning
-Basisfunktionalitäten kennen der Plattform Flatland_UI
-Produktvision in einer ersten Version
-Subziel
-Gemeinsam am Thema arbeiten und andere, wie Flatland oder FHNW ins Boot bringen
-Veröffentlichungen für AI4REALNET - Close the Human-AI Gap mit echten Experimenten
+# Ziele
+
+* MVP von Flatland_UI um damit ein Experiment mit Dispatchern machen zu können im Bereich Co-Learning
+* Basisfunktionalitäten kennen der Plattform Flatland_UI
+* Produktvision in einer ersten Version
+
+## Subziel
+* Gemeinsam am Thema arbeiten und andere, wie Flatland oder FHNW ins Boot bringen
+* Veröffentlichungen für AI4REALNET - Close the Human-AI Gap mit echten Experimenten
  
  
  
