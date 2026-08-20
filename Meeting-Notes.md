@@ -6,12 +6,12 @@
 * Basisfunktionalitäten kennen der Plattform Flatland_UI
 * Produktvision in einer ersten Version
 
-### Subziel
+## Subziel
 * Gemeinsam am Thema arbeiten und andere, wie Flatland oder FHNW ins Boot bringen
 * Veröffentlichungen für AI4REALNET - Close the Human-AI Gap mit echten Experimenten
  
  
- 
+## Agenda
 Di - Ins Thema kommen - Motivation - Produktvision - Einstieg in Flatland_UI
 Mi - Statusabgleich - 
 8:00 - 9:00 - Demos 
