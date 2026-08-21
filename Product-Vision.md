@@ -36,9 +36,16 @@ _Question: Do we talk about network operators or railway operators or control ro
 A modular HMI, a set of MARL algorithms plus simulation playground, in which the way humans and AI share the work is a configurable variable, not a fixed design. A joint and proven set of evaluation criteria supporting the assessment of the created solution.
 * Simulation environment building upon Flatland
 * Catalog of widgets that can be arranged in an HMI interface. Extensable with own widgets
-* Catalog of MARL algorithms that can be used to run the simulation
-*
-* Configuration and  of experiments through provided questionnaires, logfiles benchmarks
+* Catalog of MARL algorithms that can be used to run the simulation. Exensable with own algorithms
+* Catalog of infrastructure and scenarios.
+* Designer for infrastructure, scenarios, HMI layouts, widgets for interaction patterns  
+* Configuration and execution of experiments including questionnaires, logfiles and benchmarks to assess the solution
 
+Feasible today, on a laptop: Angular + FastAPI + Flatland, no cluster, no external services.
+
+### Business Goals
+* Developing a interdisciplinary community as part of the flatland association
+* Material for teaching purposes by flatland community members
+* Funding for further development, community activities and goals of the platform through research funds or others.
 
 
