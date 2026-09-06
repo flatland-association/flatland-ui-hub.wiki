@@ -68,3 +68,26 @@ Current relevant branches
 Additional infos:
 * [Video](https://inesctecpt.sharepoint.com/:v:/r/sites/AI4REALNET/Shared%20Documents/Team_Rail/SBB%20Demo%20MVP/Bildschirmaufnahme%202026-08-21%20um%2009.42.14.mov) from Roman on co-learning 
 * Slow Solution from Daniel on render https://flatland-ui.onrender.com
+
+## Results 
+
+### Goals and Idea Collection start
+
+<img width="4284" height="5712" alt="IMG_1149" src="https://github.com/user-attachments/assets/75d971e6-74ca-44c6-9b70-3ba25d8a0dfd" />
+
+<img width="5712" height="4284" alt="IMG_1150" src="https://github.com/user-attachments/assets/9d3e069e-8fd1-46f9-a997-134f862f8c80" />
+
+### Discussion and decision on pilot
+
+<img width="5712" height="4284" alt="IMG_1151" src="https://github.com/user-attachments/assets/ceff4a06-6229-48dd-8826-b0bd3b85e6d6" />
+
+
+### Co-Learning Process
+<img width="4284" height="5712" alt="IMG_1153" src="https://github.com/user-attachments/assets/9d998026-8a03-4568-bda3-3f51719f734f" />
+
+### Workshop Feedback
+
+<img width="4284" height="5712" alt="IMG_1165" src="https://github.com/user-attachments/assets/829f9517-8c22-4af4-8ba8-675be522ad01" />
+
+###  Next Steps/Workshop Idea
+<img width="5712" height="4284" alt="IMG_1154" src="https://github.com/user-attachments/assets/891e2691-613a-41a0-85cf-fe0871eda508" />
