@@ -87,7 +87,7 @@ Additional infos:
 
 ### Workshop Feedback
 
-<img width="4284" height="5712" alt="IMG_1165" src="https://github.com/user-attachments/assets/829f9517-8c22-4af4-8ba8-675be522ad01" />
+<img width="428" height="571" alt="IMG_1165" src="https://github.com/user-attachments/assets/829f9517-8c22-4af4-8ba8-675be522ad01" />
 
 ###  Next Steps/Workshop Idea
 <img width="571" height="428" alt="IMG_1154" src="https://github.com/user-attachments/assets/891e2691-613a-41a0-85cf-fe0871eda508" />
