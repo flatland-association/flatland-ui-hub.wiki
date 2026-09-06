@@ -4,6 +4,8 @@
 * Develop an MVP for Flatland_UI to conduct an experiment with dispatchers in the field of co-learning
 * Gain familiarity with the basic functionalities of the Flatland_UI platform
 * Create an initial version of the product vision
+<img width="403" height="302" alt="IMG_1141" src="https://github.com/user-attachments/assets/da7d0258-a9fd-4b8d-a2ed-17349d54e85a" />
+
 
 ## Subgoal
 
