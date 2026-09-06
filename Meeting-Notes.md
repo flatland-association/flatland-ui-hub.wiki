@@ -73,7 +73,7 @@ Additional infos:
 
 ### Goals and Idea Collection start
 
-<img width="4284" height="5712" alt="IMG_1149" src="https://github.com/user-attachments/assets/75d971e6-74ca-44c6-9b70-3ba25d8a0dfd" />
+<img width="428" height="571" alt="IMG_1149" src="https://github.com/user-attachments/assets/75d971e6-74ca-44c6-9b70-3ba25d8a0dfd" />
 
 <img width="5712" height="4284" alt="IMG_1150" src="https://github.com/user-attachments/assets/9d3e069e-8fd1-46f9-a997-134f862f8c80" />
 
