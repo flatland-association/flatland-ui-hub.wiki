@@ -10,7 +10,7 @@
 * Grobplanung Verprobung BZ Ende Nov/Dez
 
 ## Traktanden
-* Stand Feedback WoZ - FHNW Tec und Interactive AI 5'
+* Stand Feedback WoZ - FHNW Tec und Interactive AI 5' (Frage: ist damit allgemein Plan B gemeint? Weil InteractiveAI ist hier irrelevant)
 * Stand Snoopy 5' -> obsolet, Meeting wurde verschoben
 * Vorgehen Mergen hin zu Main - 10'
 * Blick auf das Kanban Board - 15'
