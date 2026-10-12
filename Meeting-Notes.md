@@ -3,12 +3,15 @@
 
 ## Ziele
 * Start der gemeinsamen Zusammenarbeit an Flatland UI Hub - Schritt für Schritt
+* Besonderer Fokus: Umsetzung Plan B AI4REALNET User Studies
+** Klären, was es noch alles braucht
+** Festhalten, wer dafür verantwortlich ist
 * Klären des Prozesses und Erwartungen für PR und mergen in Main
 * Grobplanung Verprobung BZ Ende Nov/Dez
 
 ## Traktanden
 * Stand Feedback WoZ - FHNW Tec und Interactive AI 5'
-* Stand Snoopy 5'
+* Stand Snoopy 5' -> obsolet, Meeting wurde verschoben
 * Vorgehen Mergen hin zu Main - 10'
 * Blick auf das Kanban Board - 15'
 ** laufende Aktivitäten
