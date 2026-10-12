@@ -1,3 +1,24 @@
+
+# 2026-10-13 Railway Gang
+
+## Ziele
+* Start der gemeinsamen Zusammenarbeit an Flatland UI Hub - Schritt für Schritt
+* Klären des Prozesses und Erwartungen für PR und mergen in Main
+* Grobplanung Verprobung BZ Ende Nov/Dez
+
+## Traktanden
+* Stand Feedback WoZ - FHNW Tec und Interactive AI 5'
+* Stand Snoopy 5'
+* Vorgehen Mergen hin zu Main - 10'
+* Blick auf das Kanban Board - 15'
+** laufende Aktivitäten
+** Aktivitäten die bereit sind 3) Klären welche gezogen werden
+* Grobplanung Verprobung BZ Ende Nov/Dez
+** Idee alles in einem Sprint
+** Kernteam definieren das Plan macht
+
+
+
 # 2026‐08‐20 Vorbereitung MeetUp AI4REALNET RAILWAY (flatland_ui)
 
 ## Ziele
