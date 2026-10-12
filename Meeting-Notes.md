@@ -17,8 +17,8 @@
 * * laufende Aktivitäten
 * * Aktivitäten die bereit sind 3) Klären welche gezogen werden
 * Grobplanung Verprobung BZ Ende Nov/Dez
-** Idee alles in einem Sprint
-** Kernteam definieren das Plan macht
+* * Idee alles in einem Sprint
+* * Kernteam definieren das Plan macht
 
 
 
