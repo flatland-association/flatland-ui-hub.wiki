@@ -11,19 +11,26 @@
 
 ## Traktanden
 * Plan B für User Study als (neues) Ziel/Meilenstein für Flatland UI
+** Was müssen wir machen in Flatland UI und wer für was erreicht werden.
+** Fokus der Arbeiten bis im Dezember ist Bereitschaft für die Evaluation
+
 * Stand Feedback WoZ - FHNW Tec und Interactive AI 5' (Frage: ist damit allgemein Plan B gemeint? Weil InteractiveAI ist hier irrelevant)
+** Wir arbeiten an einem
+
 * Stand Snoopy 5' -> obsolet, Meeting wurde verschoben
-* Vorgehen Mergen hin zu Main - 10'
-  * [prs why](https://ecosystem4engineering.substack.com/i/110226259/why-use-pull-requests) -> Reihenfolge und Abhängigkeiten
-  * [prs how](https://ecosystem4engineering.substack.com/i/110226259/how-to-use-pull-requests-effectively) -> kurze Lebenszeit, Review-Erwartung kommunizieren
-* Blick auf das Kanban Board - 15'
-* * laufende Aktivitäten
-* * Aktivitäten die bereit sind 3) Klären welche gezogen werden
+** Unabhängig von den User Studies
+
 * Grobplanung Verprobung BZ Ende Nov/Dez
 * * Idee alles in einem Sprint
 * * Kernteam definieren das Plan macht
 
-
+Später
+* Blick auf das Kanban Board - 15'
+* * laufende Aktivitäten
+* * Aktivitäten die bereit sind 3) Klären welche gezogen werden
+* Vorgehen Mergen hin zu Main - 10'
+  * [prs why](https://ecosystem4engineering.substack.com/i/110226259/why-use-pull-requests) -> Reihenfolge und Abhängigkeiten
+  * [prs how](https://ecosystem4engineering.substack.com/i/110226259/how-to-use-pull-requests-effectively) -> kurze Lebenszeit, Review-Erwartung kommunizieren
 
 # 2026‐08‐20 Vorbereitung MeetUp AI4REALNET RAILWAY (flatland_ui)
 
