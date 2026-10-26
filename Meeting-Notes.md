@@ -4,9 +4,9 @@
 * Gemeinsames Verständnis für die anstehenden Arbeiten Plan B
 
 ## Traktanden
-* Frage: wieviel Rücksicht nehmen auf explore_db bis Plan B (auf main) durch sind? Soll explore_db später 1:1 auf main oder was ist die Absicht?
-* Design-Ansatz [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) besprechen (todo: Fragen schärfen vor Meeting).
-* Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
+* (ChE) Frage: wieviel Rücksicht nehmen auf explore_db bis Plan B (auf main) durch sind? Soll explore_db später 1:1 auf main oder was ist die Absicht?
+* (ChE) Design-Ansatz [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) besprechen (todo: Fragen schärfen vor Meeting).
+* (MM) Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
 
 
 # 2026-10-13 Railway Gang
