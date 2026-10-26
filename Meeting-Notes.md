@@ -5,6 +5,7 @@
 * Aktueller Stand (jede:r)
 * Zeitplan und Verantwortlichkeiten (ev. von Samira und wir ergänzen)
 * Nächste Tätigkeiten schärfen bis zum nächsten Meeting
+* Paris Januar - Wer? Workshop eher Mo oder Mi? Konferenz ist Di Nachmittag
 * Outlook, Vision und Ideen
 
 
