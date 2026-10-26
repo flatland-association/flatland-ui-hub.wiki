@@ -1,7 +1,7 @@
 # 2026-10-27 Railway Gang
 
 ## Ziele
-* Gemeinsames Verständnis für die anstehenden Arbeiten Plan B
+* Gemeinsames Verständnis und Übersicht für die anstehenden Arbeiten Plan B
 
 ## Traktanden
 * (ChE) Frage: wieviel Rücksicht nehmen auf explore_db bis Plan B (auf main) durch sind? Soll explore_db später 1:1 auf main oder was ist die Absicht?
