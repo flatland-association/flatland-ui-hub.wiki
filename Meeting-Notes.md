@@ -1,3 +1,11 @@
+# 2026-10-17 Railway Gang
+
+## Ziele
+* Gemeinsames Verständnis für die anstehenden Arbeiten Plan B
+
+## Traktanden
+* Frage: wieviel Rücksicht nehmen auf explore_db bis Plan B (auf main) durch sind? Soll explore_db später 1:1 auf main oder was ist die Absicht?
+* Design-Ansatz [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) besprechen (todo: Fragen schärfen vor Meeting).
 
 # 2026-10-13 Railway Gang
 
