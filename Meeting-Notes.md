@@ -28,6 +28,7 @@
 * Varia:
   * _Diskussion/Entscheid_: MMgeht nochmals auf Samira nach Iteration mit den aktuellen Findings.
   * _Diskussion/Entscheid_: Questionnaire allenfalls mit iPad daneben lösen? Habe nicht Erwartung, dass schon integrieren für Plan B.
+  * _Diskussion/Entscheid_: nur Co-Learning? Bei zweiter Runde Dezember mit Kontrollgruppe. (....)
 
 
 ### Weitere Traktandnen -> eher für Vertiefungssession?
