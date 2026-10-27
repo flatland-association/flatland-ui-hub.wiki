@@ -14,11 +14,19 @@
 * Gemeinsames Verständnis und Übersicht für die anstehenden Arbeiten Plan B
 
 ## Traktanden
-* (ChE) Frage: wieviel Rücksicht nehmen auf explore_db bis Plan B (auf main) durch sind? Soll explore_db später 1:1 auf main oder was ist die Absicht?
-* (ChE) Design-Ansatz [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) besprechen (todo: Fragen schärfen vor Meeting).
 * (MM) Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
 * (MM) Frage: Welche Policy/Agent verwenden wir in den Experimenten?
 * (DB) Frage: Paris: Workshop mit anderen. Mo oder Mi. Di ist ja Abschluss.
+* (ChE) Auf wen darf ich bei folgenden Aufgaben für Plan B zugehen, um kurz Design-Entscheide zu besprechen (Pull-Prinzip) und Review? 
+  * [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) gewisse UI-Elemente anpassen/ausblenden für die Experimente
+  * [pr #148](https://github.com/flatland-association/flatland-ui-hub/pull/156) Experiment-Workflow implementieren: "geführtes Experiment starten", 4 Szenarien durch und dann Questionnaire.
+  * [pr #157](https://github.com/flatland-association/flatland-ui-hub/pull/157) Logging für Plan B, erweiterter Session-Export mit Clicks etc.
+
+
+
+### Weitere Traktandnen -> eher für Vertiefungssession?
+
+* (ChE) Frage: wieviel Rücksicht nehmen auf explore_db bis Plan B (auf main) durch sind? Soll explore_db später 1:1 auf main oder was ist die Absicht?
 
 Vorschlag zur Diskussion zu Traktandum "Wieviel Rücksicht"
 MAIN ist die stabile, testbare und verständliche Version für Samira, Disponenten sowie Demonstrationen. Für Qualität, Stabilität und Nachvollziehbarkeit liegt die Verantwortung bei Flatland.
