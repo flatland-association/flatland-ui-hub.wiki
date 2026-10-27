@@ -20,6 +20,26 @@
 * (MM) Frage: Welche Policy/Agent verwenden wir in den Experimenten?
 * (DB) Frage: Paris: Workshop mit anderen. Mo oder Mi. Di ist ja Abschluss.
 
+Vorschlag zur Diskussion zu Traktandum "Wieviel Rücksicht"
+MAIN ist die stabile, testbare und verständliche Version für Samira, Disponenten sowie Demonstrationen. Für Qualität, Stabilität und Nachvollziehbarkeit liegt die Verantwortung bei Flatland.
+ 
+explore_db dient als Raum für Experimente, neue Konzepte, Co-Learning der KI, Director Mode sowie die Bewertung und Erklärung von Entscheidungen. Der Branch ist bewusst als Innovationsraum gedacht. Dabei kann explore_db nur ein Beispiel sein; künftig können weitere explorative Branches oder Umgebungen entstehen, um neue Ideen auszuprobieren, ohne die Stabilität von MAIN zu gefährden. Die Verantwortung liegt primär bei den jeweiligen Contributoren.
+ 
+Aktuell läuft einiges noch parallel und das ist auch gut so, denn wir brauchen noch recht viel exploration um das Theme verstehen zu können und wissen aufbauen zu können.Deshalb sollte aus unserer/meiner Sicht weiterhin explorative(r) Branch (s) bestehen bleiben, um neue Konzepte, Experimente und Lernansätze unabhängig von den Stabilitätsanforderungen von MAIN vorantreiben zu können.
+ 
+Der Wissenstransfer von Experimenten nach Flatland beziehungsweise MAIN ist grundsätzlich gewünscht, sollte aber aktuell noch nicht zu stark formalisiert 
+werden. Hier benötigen wir vermutlich zusätzliches Flatland-Wissen, um einen geeigneten Prozess zu definieren.
+(TBD = To be discussed/decided)
+
+* CHE & MM : Stabilität halten für Experimente. Wichtige Changes doch schon integrieren.
+* TBD [fix: Terminology glossary and inventory by aiAdrian · Pull Request #113 · flatland-association/flatl…](https://github.com/flatland- association/flatland-ui-hub/pull/113) - Terminology würde ich gerne jetzt schon drin haben in beiden.
+* TBD: Tasks aus Evaluation von Samira. Wer macht sie und die würden dann in MAIN gehen und von dort zurück nach explored_db
+* TBD: Co-Learning des Menschen. Verbessertes Simulationsmodul un Input für KI zum lernen könnte schon genutzt werden.
+* AE, RL, GV: Experimente rund um Co-Learning der KI (nicht des Menschen) und Direktor Mode in Explore_DB
+* TBD: e2e testsuite, resp. Playwright integration GV vs aktueller Stand MAIN
+* TBD: Begrifflichkeit Automatisierung und Interaction Mode. Aktuell verweisen wir auf die Unterteilung im Vorhaben und brauchen das u.a. auch um Widgets zu beschreiben. Ich will das geradeziehen und ein besseres Human Factors Konzept einbinden. Vorschlag wäre das in Explore_DB zu bauen
+
+
 # 2026-10-13 Railway Gang
 
 ## Ziele
