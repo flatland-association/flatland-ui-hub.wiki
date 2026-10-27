@@ -8,6 +8,7 @@
 * Outlook, Vision und Ideen
 
 
+
 # 2026-10-27 Railway Gang
 
 ## Ziele
@@ -16,7 +17,7 @@
 ## Traktanden
 * (MM) Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
   * Frage: Welche Policy/Agent verwenden wir in den Experimenten? -> _Diskussion/Entscheid_: Brauchen wir wirklich RL-Agent für Plan B? Nicht zwingend, aber nice to have. Roman versucht zeitnah etwas mit PPO
-  * Frage: Reflexion unmittelbar nach Entscheid oder nach Szenario (mit potentiell mehreren Entscheiden)? Wurde das schonmal besprochen?
+  * Frage: Reflexion unmittelbar nach Entscheid oder nach Szenario (mit potentiell mehreren Entscheiden)? Wurde das schonmal besprochen? -> _Diskussion/Entscheid_: db hat Konzept Samira so verstanden, mal fahren mit unmittelbar nach Entscheid und in Evaluation Umgang damit verfeinern. 
   * Frage: Wie soll ein Tutorial aussehen? Ein "Probeszenario"? Video? ...?
   * Frage: Welche Grössen / KPI / Impact analysis / ... soll den Dispatchern angezeigt werden (was interessiert sie und hilft ihnen überhaupt)?
 * (ChE) Auf wen darf ich bei folgenden Aufgaben für Plan B zugehen, um kurz Design-Entscheide zu besprechen (Pull-Prinzip) und Review? 
