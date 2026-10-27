@@ -1,11 +1,10 @@
 # 2026-11-03 Railway Gang Vertiefungssession
 
 ## Mögliche Themen
-* Input: Kanban und Zusammenarbeit (ev. von jemand anders als db)
+* Input: Kanban und Zusammenarbeit (ev. von jemand anders als db) - DB - fände ich gut, wenn es jemand anders macht.
 * Aktueller Stand (jede:r)
 * Zeitplan und Verantwortlichkeiten (ev. von Samira und wir ergänzen)
 * Nächste Tätigkeiten schärfen bis zum nächsten Meeting
-* Paris Januar - Wer? Workshop eher Mo oder Mi? Konferenz ist Di Nachmittag
 * Outlook, Vision und Ideen
 
 
@@ -19,7 +18,7 @@
 * (ChE) Design-Ansatz [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) besprechen (todo: Fragen schärfen vor Meeting).
 * (MM) Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
 * (MM) Frage: Welche Policy/Agent verwenden wir in den Experimenten?
-
+* (DB) Frage: Paris: Workshop mit anderen. Mo oder Mi. Di ist ja Abschluss.
 
 # 2026-10-13 Railway Gang
 
