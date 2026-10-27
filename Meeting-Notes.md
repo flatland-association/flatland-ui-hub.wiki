@@ -15,7 +15,7 @@
 
 ## Traktanden
 * (MM) Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
-  * Frage: Welche Policy/Agent verwenden wir in den Experimenten?
+  * Frage: Welche Policy/Agent verwenden wir in den Experimenten? -> _Diskussion/Entscheid_: Brauchen wir wirklich RL-Agent für Plan B? Nicht zwingend, aber nice to have. Roman versucht zeitnah etwas mit PPO
   * Frage: Reflexion unmittelbar nach Entscheid oder nach Szenario (mit potentiell mehreren Entscheiden)? Wurde das schonmal besprochen?
   * Frage: Wie soll ein Tutorial aussehen? Ein "Probeszenario"? Video? ...?
   * Frage: Welche Grössen / KPI / Impact analysis / ... soll den Dispatchern angezeigt werden (was interessiert sie und hilft ihnen überhaupt)?
