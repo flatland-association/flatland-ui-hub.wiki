@@ -25,6 +25,9 @@
   * [pr #148](https://github.com/flatland-association/flatland-ui-hub/pull/156) Experiment-Workflow implementieren: "geführtes Experiment starten", 4 Szenarien durch und dann Questionnaire.
   * [pr #157](https://github.com/flatland-association/flatland-ui-hub/pull/157) Logging für Plan B, erweiterter Session-Export mit Clicks etc.
 * (DB) Frage: Paris: Workshop mit anderen. Mo oder Mi. Di ist ja Abschluss.
+* Varia:
+  * _Diskussion/Entscheid_: MMgeht nochmals auf Samira nach Iteration mit den aktuellen Findings.
+  * _Diskussion/Entscheid_: Questionnaire allenfalls mit iPad daneben lösen? Habe nicht Erwartung, dass schon integrieren für Plan B.
 
 
 ### Weitere Traktandnen -> eher für Vertiefungssession?
