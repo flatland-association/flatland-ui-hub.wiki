@@ -15,7 +15,10 @@
 
 ## Traktanden
 * (MM) Blick aufs [Board](https://github.com/orgs/flatland-association/projects/3): alles drauf, woran wir arbeiten? Ziel Plan B, Rest zurückstellen.
-* (MM) Frage: Welche Policy/Agent verwenden wir in den Experimenten?
+  * Frage: Welche Policy/Agent verwenden wir in den Experimenten?
+  * Frage: Reflexion unmittelbar nach Entscheid oder nach Szenario (mit potentiell mehreren Entscheiden)? Wurde das schonmal besprochen?
+  * Frage: Wie soll ein Tutorial aussehen? Ein "Probeszenario"? Video? ...?
+  * Frage: Welche Grössen / KPI / Impact analysis / ... soll den Dispatchern angezeigt werden (was interessiert sie und hilft ihnen überhaupt)?
 * (DB) Frage: Paris: Workshop mit anderen. Mo oder Mi. Di ist ja Abschluss.
 * (ChE) Auf wen darf ich bei folgenden Aufgaben für Plan B zugehen, um kurz Design-Entscheide zu besprechen (Pull-Prinzip) und Review? 
   * [pr #146](https://github.com/flatland-association/flatland-ui-hub/pull/146) gewisse UI-Elemente anpassen/ausblenden für die Experimente
