@@ -6,8 +6,7 @@
 * ~~Zeitplan und Verantwortlichkeiten (ev. von Samira und wir ergänzen)~~
 * Nächste Tätigkeiten schärfen bis zum nächsten Meeting (MM)
 * Input: Kanban und Zusammenarbeit - (MM, ChE)
-* Outlook, Vision und Ideen (db?)
-
+* Outlook, ~~Vision~~ und Ideen (db?)
 
 # 2026-10-27 Railway Gang
 
