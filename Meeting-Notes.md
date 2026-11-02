@@ -1,12 +1,12 @@
 # 2026-11-03 Railway Gang Vertiefungssession
 
 ## Mögliche Themen
-* Input: Kanban und Zusammenarbeit (ev. von jemand anders als db) - DB - fände ich gut, wenn es jemand anders macht.
+* Walk-Through aktueller Stand Experiment-Setup
 * Aktueller Stand (jede:r)
-* Zeitplan und Verantwortlichkeiten (ev. von Samira und wir ergänzen)
+* ~~Zeitplan und Verantwortlichkeiten (ev. von Samira und wir ergänzen)~~
 * Nächste Tätigkeiten schärfen bis zum nächsten Meeting
+* Input: Kanban und Zusammenarbeit (ev. von jemand anders als db) - DB - fände ich gut, wenn es jemand anders macht.
 * Outlook, Vision und Ideen
-
 
 
 # 2026-10-27 Railway Gang
