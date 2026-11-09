@@ -1,3 +1,11 @@
+# 2026-11-10 Railway Gang
+## Ziele
+* Gemeinsames Verständnis und Übersicht für die verbleibenden Arbeiten Plan B
+
+## Traktanden
+* Walk-Through aktueller Stand Experiment-Setup, insbes. welche Policy (MM, ChE)
+
+
 # 2026-11-03 Railway Gang Vertiefungssession
 
 ## Mögliche Themen
