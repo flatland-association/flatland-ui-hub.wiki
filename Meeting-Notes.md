@@ -4,6 +4,8 @@
 
 ## Traktanden
 * Walk-Through aktueller Stand Experiment-Setup, insbes. welche Policy (MM, ChE)
+* Plan Anwesenheiten zwischen den Experimenten
+* Unterstützung UX vor und während der Experimente beim UI
 
 
 # 2026-11-03 Railway Gang Vertiefungssession
