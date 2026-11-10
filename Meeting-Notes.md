@@ -4,8 +4,14 @@
 
 ## Traktanden
 * Walk-Through aktueller Stand Experiment-Setup, insbes. welche Policy (MM, ChE)
+  * Frage Gereon zu Fragebogen: Weshalb 5/7 Optionen und nicht überll 5? -> Frage an Samira
 * Plan Anwesenheiten zwischen den Experimenten
+  Ablauf:
+  * 23.11. User Studies
+  * 24.11. Auswertung FHNW
+  * 25.11. Feedbach FHNW an Flatland
 * Unterstützung UX vor und während der Experimente beim UI
+  * DB würde UX-lerin einspannen, falls gewollt/nötig
 
 
 # 2026-11-03 Railway Gang Vertiefungssession
