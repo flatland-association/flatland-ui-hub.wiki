@@ -1,6 +1,7 @@
 # 2026-11-10 Railway Gang
 ## Ziele
 * Gemeinsames Verständnis und Übersicht für die verbleibenden Arbeiten Plan B
+  * Wichtigster fehlender Puzzle-Stein: Agent/Policy -> Manuel kontaktiert Roman und weist ihm ein [Ticket](https://github.com/orgs/flatland-association/projects/3/views/1?pane=issue&itemId=299990410&issue=flatland-association%7Cflatland-ui-hub%7C186) zu. 
 
 ## Traktanden
 * Walk-Through aktueller Stand Experiment-Setup, insbes. welche Policy (MM, ChE)
