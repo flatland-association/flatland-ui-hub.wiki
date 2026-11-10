@@ -7,6 +7,7 @@
 * Walk-Through aktueller Stand Experiment-Setup, insbes. welche Policy (MM, ChE)
   * Frage Gereon zu Fragebogen: Weshalb 5/7 Optionen und nicht überll 5? -> Frage an Samira
 * Plan Anwesenheiten zwischen den Experimenten
+  
   Ablauf:
   * 23.11. User Studies
   * 24.11. Auswertung FHNW
