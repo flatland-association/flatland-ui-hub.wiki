@@ -13,7 +13,7 @@
   * 24.11. Auswertung FHNW
   * 25.11. Feedbach FHNW an Flatland
 * Unterstützung UX vor und während der Experimente beim UI
-  * DB würde UX-lerin einspannen, falls gewollt/nötig
+  * DB würde Lorena (UX-leri) einspannen, falls gewollt/nötig
 
 
 # 2026-11-03 Railway Gang Vertiefungssession
