@@ -1,3 +1,17 @@
+# 2026-22-12 Railway Gang
+## Ziele
+* Beyond Plan B, was müssen wir für die Januar Events vorbereiten (Webinar & Abschluss). Beyond January besprechen wir im 2027.
+* Ready for implementation durchgehen und Vorgehen klären, insbesondere Contribute und Merge Process
+
+## Traktanden
+* Merge Explore_DB zu MAIN - Wie vorgehen?
+* Contribute Prozess - Wie machen wir das in Zukunft? (Siehe u.a. Vorschlag vor Plan B von Christian und Manuel mit Feedback von Daniel)
+* Statusupdate Webinar
+* Statusupdate Demo am Abschlussevent
+* Kanban Board - Start mit Ready to implement und dann Backlog
+
+
+
 # 2026-11-10 Railway Gang
 ## Ziele
 * Gemeinsames Verständnis und Übersicht für die verbleibenden Arbeiten Plan B
