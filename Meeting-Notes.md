@@ -5,18 +5,18 @@
 
 ## Traktanden / Protokoll
 * Merge Explore_DB zu MAIN - Wie vorgehen?
-** Manuel M mergt. Siehe Ticket: https://github.com/flatland-association/flatland-ui-hub/issues/258
-** D3.3 können wir den aktuellen Stand übermitteln. Daniel würde informieren, wenn gewisse Sachen rausgenommen werden könnten. https://github.com/flatland-association/flatland-ui-hub/issues/256
+  * Manuel M mergt. Siehe Ticket: https://github.com/flatland-association/flatland-ui-hub/issues/258
+  * D3.3 können wir den aktuellen Stand übermitteln. Daniel würde informieren, wenn gewisse Sachen rausgenommen werden könnten. https://github.com/flatland-association/flatland-ui-hub/issues/256
 * Contribute Prozess - Wie machen wir das in Zukunft? (Siehe u.a. Vorschlag vor Plan B von Christian und Manuel mit Feedback von Daniel)
-** Machen wir, wenn alle wieder da sind
+  * Machen wir, wenn alle wieder da sind
 * Statusupdate Webinar
-** Nicht behandelt
+  * Nicht behandelt
 * Statusupdate Demo am Abschlussevent
-** Kurze Besprechung Ticket
+  * Kurze Besprechung Ticket
 * Kanban Board - Start mit Ready to implement und dann Backlog
-** nicht behandelt
+  * nicht behandelt
 * AMLD
-** Siehe Ticket: https://github.com/flatland-association/flatland-ui-hub/issues/154 - Christian macht sich Gedanken zur Online-Version.
+  * Siehe Ticket: https://github.com/flatland-association/flatland-ui-hub/issues/154 - Christian macht sich Gedanken zur Online-Version.
 * Diskussion über Workshop am 27.1 und Teilnahme. U.a. im Kontext der noch verbleibenden Stunden und Beitrag. Klärung im Januar
 
 
