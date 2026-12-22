@@ -3,13 +3,21 @@
 * Beyond Plan B, was müssen wir für die Januar Events vorbereiten (Webinar & Abschluss). Beyond January besprechen wir im 2027.
 * Ready for implementation durchgehen und Vorgehen klären, insbesondere Contribute und Merge Process
 
-## Traktanden
+## Traktanden / Protokoll
 * Merge Explore_DB zu MAIN - Wie vorgehen?
+** Manuel M mergt. Siehe Ticket: https://github.com/flatland-association/flatland-ui-hub/issues/258
+** D3.3 können wir den aktuellen Stand übermitteln. Daniel würde informieren, wenn gewisse Sachen rausgenommen werden könnten. https://github.com/flatland-association/flatland-ui-hub/issues/256
 * Contribute Prozess - Wie machen wir das in Zukunft? (Siehe u.a. Vorschlag vor Plan B von Christian und Manuel mit Feedback von Daniel)
+** Machen wir, wenn alle wieder da sind
 * Statusupdate Webinar
+** Nicht behandelt
 * Statusupdate Demo am Abschlussevent
+** Kurze Besprechung Ticket
 * Kanban Board - Start mit Ready to implement und dann Backlog
-
+** nicht behandelt
+* AMLD
+** Siehe Ticket: https://github.com/flatland-association/flatland-ui-hub/issues/154 - Christian macht sich Gedanken zur Online-Version.
+* Diskussion über Workshop am 27.1 und Teilnahme. U.a. im Kontext der noch verbleibenden Stunden und Beitrag. Klärung im Januar
 
 
 # 2026-11-10 Railway Gang
